@@ -1,0 +1,1 @@
+El script básico para poder clonarse y adaptarlo para su propio ambiente lo encuentran en [script](https://github.com/jnahas55/tesis-scripts)
