@@ -1,4 +1,4 @@
-## ## # ## Para agregar Git
+## **Para agregar Git**
 
 ***
 
@@ -16,4 +16,4 @@
 
 6) git commit -m "mensaje_para_el_commit"
 
-7) git push****
+7) git push
