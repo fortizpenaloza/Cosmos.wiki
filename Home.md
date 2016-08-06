@@ -24,3 +24,5 @@ Hay que añadir ThinkSpeak como librería de Arduino.
 5) Dentro de /Arduino/libraries crear un link simbólico al repo local de ThingSpeak "ln -s ~/Escritorio/IOT-UCA/ThingSpeak_RL/Cosa-ThingSpeak thingSpeak"
 
 6) Abrir el Arduino de nuevo y fijase que en 'Archivo-Ejemplos' aparezcan los 3 de ThingSpeak; también fijarse que en Herramientas-Placa aparezcan las de Cosa.
+
+[Cómo condigurar Git en Linux](https://github.com/iot-uca/IoT/wiki/Git-en-Linux)
