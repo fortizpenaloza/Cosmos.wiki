@@ -1,5 +1,6 @@
-Welcome to the IoT-Uca wiki!
+Bienvenido a la wiki del proyecto final del siglo!
 
+Aquí encontrarás todo lo necesario para configurar bien tu ambiente y sacar todo andando como piña!!
 
 
 [Cómo configurar Git en Linux](https://github.com/iot-uca/IoT/wiki/Git-en-Linux)
