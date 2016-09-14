@@ -3,7 +3,8 @@
 1) sudo apt-get install arp-scan (no viene por defecto en Ubuntu)
 
 2) Si usamos **Wi-Fi**:         sudo arp-scan -l --interface=wlan0
-   Si usamos **Ethernet**:      sudo arp-scan -l --interface=eth0
+   
+Si usamos **Ethernet**:      sudo arp-scan -l --interface=eth0
 
 
 ***
