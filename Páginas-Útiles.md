@@ -6,6 +6,12 @@
    
 Si usamos **Ethernet**:      sudo arp-scan -l --interface=eth0
 
+_Alternativas_
+
+arp-scan --localnet
+
+Usando nmap ->   nmap -sP 192.168.0.1/24
+
 http://askubuntu.com/questions/82480/how-to-see-all-computers-connected-to-a-network
 
 ***
