@@ -6,6 +6,7 @@
    
 Si usamos **Ethernet**:      sudo arp-scan -l --interface=eth0
 
+http://askubuntu.com/questions/82480/how-to-see-all-computers-connected-to-a-network
 
 ***
 
