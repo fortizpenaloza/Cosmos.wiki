@@ -3,9 +3,7 @@ We need to:
 - change the capabilities of the dumpcap program.
 
 sudo chgrp myusername /usr/bin/dumpcap
-
 sudo chmod 750 /usr/bin/dumpcap
-
 sudo setcap cap_net_raw,cap_net_admin+eip /usr/bin/dumpcap
 
 Source: https://ubuntuforums.org/showthread.php?t=2039978
