@@ -7,6 +7,8 @@ Aquí encontrarás todo lo necesario para configurar bien tu ambiente y sacar to
 
 [Cosa & ThingSpeak con Arduino IDE](https://github.com/iot-uca/IoT/wiki/Cosa-y-ThingSpeak-en-Arduino-IDE)
 
-[Script to get started with IoT-UCA](https://github.com/iot-uca/IoT/wiki/Script-B%C3%A1sico)
+[Basic script](https://github.com/iot-uca/IoT/wiki/Script-B%C3%A1sico)
 
 [Tips y Links Útiles](https://github.com/iot-uca/IoT/wiki/P%C3%A1ginas-%C3%9Atiles)
+
+[Script to get started with IoT-UCA](https://github.com/iot-uca/IoT/wiki/Script-B%C3%A1sico)
