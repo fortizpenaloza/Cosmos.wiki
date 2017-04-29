@@ -11,4 +11,4 @@ Aquí encontrarás todo lo necesario para configurar bien tu ambiente y sacar to
 
 [Tips y Links Útiles](https://github.com/iot-uca/IoT/wiki/P%C3%A1ginas-%C3%9Atiles)
 
-[Script to get started with IoT-UCA](https://github.com/iot-uca/IoT/wiki/IoT-UCA-instalation-script)
+[Script to get started with IoT-UCA](https://github.com/iot-uca/IoT/wiki/IoT-UCA-installation-script)
